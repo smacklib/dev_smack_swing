@@ -34,7 +34,7 @@ public class MultiSplitLayoutTest
      */
     private static String normalizeLines( String lines )
     {
-        String[] splitLines = lines.split( StringUtil.EOL );
+        String[] splitLines = lines.split( "\\r\\n|\\r|\\n" );
 
         for ( int i = 0 ; i < splitLines.length ; i++ )
             splitLines[i] = splitLines[i].trim();

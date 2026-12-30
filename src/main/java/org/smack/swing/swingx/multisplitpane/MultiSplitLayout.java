@@ -491,7 +491,7 @@ public class MultiSplitLayout
                     indentation,
                     getClass().getSimpleName(),
                     weight(),
-                    StringUtil.concatenate( ",\n", nodeStrings ) );
+                    StringUtil.concatenate( "," + StringUtil.EOL, nodeStrings ) );
         }
     }
 

@@ -21,7 +21,6 @@
 
 package org.smack.swing.swingx;
 
-import java.applet.Applet;
 import java.awt.Color;
 import java.awt.Container;
 import java.awt.Dimension;
@@ -31,7 +30,6 @@ import java.awt.Graphics2D;
 import java.awt.Insets;
 import java.awt.Rectangle;
 import java.awt.Shape;
-import java.awt.Window;
 import java.awt.event.HierarchyBoundsAdapter;
 import java.awt.event.HierarchyEvent;
 import java.awt.font.TextAttribute;
@@ -567,15 +565,6 @@ public class JXLabel extends JLabel implements BackgroundPaintable {
             return null;
         }
         return view;
-    }
-
-    private Container getViewport() {
-        for(Container p = this; p != null; p = p.getParent()) {
-            if(p instanceof Window || p instanceof Applet || p instanceof JViewport) {
-                return p;
-            }
-        }
-        return null;
     }
 
     private Rectangle calculateIconRect() {
